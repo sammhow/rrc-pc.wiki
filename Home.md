@@ -2,6 +2,10 @@ Welcome to the rrc-pc wiki!
 
 This is the basic setup of a car pc for a Range Rover Classic - although it could be for anything.
 
+I created this because I haven't found anything else that does exactly what I want
+
+[CranknkShaft](https://getcrankshaft.com) is a great option if you want to use AndroidAuto
+
 I used PostmarketOS with PlasmaMobile because it gives the best experience for a touch interface that I have tried.
 
 The system has a small Python script which monitors a GPIO pin to detect when the ignition is switched off. 
