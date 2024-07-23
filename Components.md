@@ -1,5 +1,3 @@
-# Components
-
 I have used off the shelf components which are relatively cheap and easy to get hold of
 
 - Raspberry Pi
