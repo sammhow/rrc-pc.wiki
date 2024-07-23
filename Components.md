@@ -1,0 +1,26 @@
+# Components
+
+I have used off the shelf components which are relatively cheap and easy to get hold of
+
+- Raspberry Pi
+	- Preferably a 5 with an NVMe hat for improved boot time and general performance
+        - An RPi 4 works perfectly well, but takes quite a bit longer to get to the login screen
+
+- 7in Touch screen
+        - I used a 7" Elecrow QLED touchscreen
+
+- GPS receiver
+	- I used a GlobalSat BU-353-S4 USB GPS Receiver 
+
+- USB sound card
+
+- Programmable relay to auto power off the PC
+	- [Multi-Functional 6V-28V Time Delay Relay](https://timers.shop/Multi-Functional-6V-28V-Time-Delay-Relay-Timer--10-amp-V8_p_79.html) is the only one I have found that does exactly what I need
+        - You'll also need the [Universal programmer](https://timers.shop/Universal-programmer-for-timer-V8_p_78.html)
+
+- 2x 12v-5v converters - one for RPi power the other for a powered USB hub
+
+- 12v-3v converter to trigger power-off counter.
+        - DollaTek 1117 are suitable
+
+Connect the 3v output of the trigger converter to GPIO 17 and the ground to Pin 6
