@@ -22,3 +22,5 @@ I have used off the shelf components which are relatively cheap and easy to get 
         - DollaTek 1117 are suitable
 
 Connect the 3v output of the trigger converter to GPIO 17 and the ground to Pin 6
+
+I also recommend a physical switch on the power in line to the RPi so that it can be power cycled independently to the vehicle ignition switch.
