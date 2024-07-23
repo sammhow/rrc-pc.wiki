@@ -1,0 +1,3 @@
+- TTL serial cable for RoverGauge
+- DVB receiver for DAB radio - note that welle.io is not avaiable in the default repos.
+- Temperature probe for outside and or inside temps
