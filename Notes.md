@@ -1,0 +1,11 @@
+- This has pre-built versions of excellent RoverGauge and libcomm14cux
+    - https://github.com/colinbourassa/rovergauge
+    - https://github.com/colinbourassa/libcomm14cux
+- They are easy to compile, but building form source requires a host of packages I didn't want on my working device
+
+
+- There is an issue with permissions on WiFi connections, if it doesn't connect at boot time -
+	- Edit /etc/NetworkManager/system-connections/[your wifi].nmconnection and remove the permissions
+		- Before ```permissions=user:user:;```
+		- After ```permissions=```
+- If using a Raspberry Pi 4 I would suggest overclocking it
