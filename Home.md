@@ -1,0 +1,11 @@
+Welcome to the rrc-pc wiki!
+
+This is the basic setup of a car pc for a Range Rover Classic - although it could be for anything.
+
+I used PostmarketOS with PlasmaMobile because it gives the best experience for a touch interface that I have tried.
+
+The system has a small Python script which monitors a GPIO pin to detect when the ignition is switched off. 
+Once the ignition is switched off, the counter immediately blanks the screen, then waits 9 minutes - enough time to pay for petrol etc. - before soft powering off the RPi. 
+
+After 10 minutes the programmable relay cuts power, saving the battery.
+
