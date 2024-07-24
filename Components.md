@@ -17,6 +17,8 @@ I have used off the shelf components which are relatively cheap and easy to get 
         - You'll also need the [Universal programmer](https://timers.shop/Universal-programmer-for-timer-V8_p_78.html)
 
 - 2x 12v-5v converters - one for RPi power the other for a powered USB hub
+  - The RPi struggles to power much more than the screen - a 4 won't do the screen and an NVMe drive
+  - I use a hub for the sound, gps and TTL adaptors (and NVMe with a RPi 4)
 
 - 12v-3v converter to trigger power-off counter.
         - DollaTek 1117 are suitable
