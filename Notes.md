@@ -1,7 +1,7 @@
-- This has pre-built versions of excellent RoverGauge and libcomm14cux
+- This has pre-built versions of the excellent RoverGauge and libcomm14cux
     - https://github.com/colinbourassa/rovergauge
     - https://github.com/colinbourassa/libcomm14cux
-- They are easy to compile, but building form source requires a host of packages I didn't want on my working device
+- They are easy to compile, but building from source requires a host of packages I didn't want on my working device
 
 
 - There is an issue with permissions on WiFi connections, if it doesn't connect at boot time -
