@@ -9,3 +9,7 @@
 		- Before ```permissions=user:user:;```
 		- After ```permissions=```
 - If using a Raspberry Pi 4 I would suggest overclocking it
+
+- In Waydroid, if apps like Amazon Music are not showing full screen and look like they are in portrait mode, try
+    - ```waydroid shell```
+    - ```wm set-fix-to-user-rotation disabled```
