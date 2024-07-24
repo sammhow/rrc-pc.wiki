@@ -11,5 +11,8 @@
 - If using a Raspberry Pi 4 I would suggest overclocking it
 
 - In Waydroid, if apps like Amazon Music are not showing full screen and look like they are in portrait mode, try
+    - Install Rotation Control and fix it to portrait
     - ```waydroid shell```
     - ```wm set-fix-to-user-rotation disabled```
+
+
