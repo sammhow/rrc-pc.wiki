@@ -2,6 +2,8 @@ Welcome to the rrc-pc wiki!
 
 This is the basic setup of a car pc for a Range Rover Classic - although it could be for anything
 
+![homescreen](https://github.com/user-attachments/assets/675c1967-6542-4735-a9d1-93a96aadab90)
+
 [RoverGauge](https://github.com/colinbourassa/rovergauge) and [libcomm14cux](https://github.com/colinbourassa/libcomm14cux) are the things that make this specific to the Range Rover 
 
 For example, you could add [MEMSGauge](https://github.com/colinbourassa/memsgauge) with [librosco](https://github.com/colinbourassa/librosco) for the Mini
