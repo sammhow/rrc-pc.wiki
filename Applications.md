@@ -5,3 +5,5 @@ After quite a lot of testing and experimenting I have settled on
 - Gnome-Shortwave - Internet radio, great interface for touch screens
 
 I also use Waydroid for a few Android apps.
+
+![puremaps](https://github.com/user-attachments/assets/9324ef00-68da-454c-96fc-9a69de2e1c01)
