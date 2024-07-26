@@ -21,3 +21,4 @@ If the ignition is switched back on within 9 minutes the screen should power bac
 
 After 10 minutes the programmable relay cuts power, saving the battery
 
+Remember to drive carefully and concentrate on the road.
