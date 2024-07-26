@@ -27,6 +27,6 @@ Connect the 3v output of the trigger converter to GPIO 17 and the ground to Pin 
 
 I also recommend a physical switch on the power in line to the RPi so that it can be power cycled independently to the vehicle ignition switch.
 
-Wiring diagram
+Wiring diagram - I take no responsibility for your wiring skills
 ![RRC PC Diagram](https://github.com/user-attachments/assets/593a04a5-b0e7-4b18-b4e8-ad6712f96ba8)
 
