@@ -10,6 +10,8 @@
 		- After ```permissions=```
 - If using a Raspberry Pi 4 I would suggest overclocking it
 
+- You will probably need active cooling (i.e. a fan) for the Raspberry Pi
+
 - In Waydroid, if apps like Amazon Music are not showing full screen and look like they are in portrait mode, try
     - Install Rotation Control and fix it to portrait
     - ```waydroid shell```
