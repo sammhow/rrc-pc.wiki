@@ -21,7 +21,7 @@
     - ```waydroid shell```
     - ```wm set-fix-to-user-rotation disabled```
 
-- Also in Waydroid, strangely it doesn't seem to get the screen width correct.
+- Also in Waydroid, strangely it doesn't seem to get the screen width correct, with my screen at least.
     - Use the ```waydroid prop set persist.waydroid.width``` command to set it
         - I ended up setting that to 980 - restart Waydroid and the app to make sure it looks correct
 
