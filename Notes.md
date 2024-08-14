@@ -1,3 +1,7 @@
+- To run the Ansible, use the command line
+
+    ```ansible-playbook -i hosts site.yml --ask-become-pass --become```
+
 - This has pre-built versions of the excellent RoverGauge and libcomm14cux
     - https://github.com/colinbourassa/rovergauge
     - https://github.com/colinbourassa/libcomm14cux
