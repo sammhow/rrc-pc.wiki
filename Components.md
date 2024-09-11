@@ -8,7 +8,8 @@ I have used off the shelf components which are relatively cheap and easy to get 
         - I used a 7" Elecrow QLED touchscreen
 
 - GPS receiver
-	- I used a GlobalSat BU-353-S4 USB GPS Receiver 
+	- I used a GlobalSat BU-353-S4 USB GPS Receiver
+        - Needs to be in NMEA mode - ```gpsctl -f -n -s 4800 /dev/ttyUSB[0 or whatever]```
 
 - USB sound card
 
