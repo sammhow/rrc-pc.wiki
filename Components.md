@@ -32,5 +32,6 @@ I also recommend a physical switch on the power in line to the RPi so that it ca
 Wiring diagram - I take no responsibility for your wiring skills
 
 
-![wiring diagram](https://github.com/user-attachments/assets/3b2c8637-49fb-4ee0-b1d2-bf4694d2375b)
+![wiring diagram](https://github.com/user-attachments/assets/a878359d-22d1-4f4d-9c41-72741ea5417f)
+
 
