@@ -10,6 +10,9 @@ For example, you could add [MEMSGauge](https://github.com/colinbourassa/memsgaug
 
 I created this because I haven't found anything else that does exactly what I want
 
+It's designed to be completely standalone, and doesn't require an internet connection to operate.
+  - You will need a network connection to do the initial install, and to update packages and maps etc.
+
 [CranknkShaft](https://getcrankshaft.com) is a great option if you want to use AndroidAuto
 
 I used PostmarketOS with PlasmaMobile because it gives the best experience for a touch interface that I have tried.
