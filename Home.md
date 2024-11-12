@@ -13,7 +13,7 @@ I created this because I haven't found anything else that does exactly what I wa
 It's designed to be completely standalone, and doesn't require an internet connection to operate.
   - You will need a network connection to do the initial install, and to update packages and maps etc.
 
-[CranknkShaft](https://getcrankshaft.com) is a great option if you want to use AndroidAuto
+[CrankShaft](https://getcrankshaft.com) is a great option if you want to use AndroidAuto, but it hasn't been updated for a while
 
 I used PostmarketOS with PlasmaMobile because it gives the best experience for a touch interface that I have tried.
 
