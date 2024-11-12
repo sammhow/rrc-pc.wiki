@@ -25,4 +25,5 @@
     - Use the ```waydroid prop set persist.waydroid.width``` command to set it
         - I ended up setting that to 980 - restart Waydroid and the app to make sure it looks correct
 
-
+- I had major issues with the GPS signal after installing a new slightly tinted windscreen. Even my phone struggles to get a signal
+    - Since adding an external GPS aerial and a usb powered repeater the signal is rock solid.
