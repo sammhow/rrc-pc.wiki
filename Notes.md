@@ -12,6 +12,7 @@
 	- Edit /etc/NetworkManager/system-connections/[your wifi].nmconnection and remove the permissions
 		- Before ```permissions=user:user:;```
 		- After ```permissions=```
+        - It looks like this has been fixed in v24.12
 - If using a Raspberry Pi 4 I would suggest overclocking it
 
 - You will probably need active cooling (i.e. a fan) for the Raspberry Pi
