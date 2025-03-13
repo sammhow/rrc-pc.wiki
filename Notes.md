@@ -7,6 +7,7 @@
     - https://github.com/colinbourassa/libcomm14cux
   - They are easy to compile, but building from source requires a host of packages I didn't want on my working device
 
+- If you want the system to automatically log in at boot time add `LockOnStart=false` to .config/kscreenlockerrc
 
 - There is an issue with permissions on WiFi connections, if it doesn't connect at boot time -
 	- Edit /etc/NetworkManager/system-connections/[your wifi].nmconnection and remove the permissions
